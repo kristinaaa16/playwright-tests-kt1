@@ -1,0 +1,12 @@
+{
+  "name": "playwright-tests-kt1",
+  "version": "1.0.0",
+  "description": "Кт 1: автотесты на Playwright для сайта playwright.dev",
+  "scripts": {
+    "test": "playwright test",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0"
+  }
+}
