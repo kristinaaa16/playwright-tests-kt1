@@ -31,4 +31,3 @@ npx playwright show-report
 ## Результат: тесты прошли
 
 ![Тесты прошли](docs/tests-passed.png)
-# playwright-tests-kt1
